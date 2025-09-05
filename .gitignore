@@ -8,7 +8,7 @@ obj/
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
-Makefile
+build/Makefile
 *.cmake
 !CMakeLists.txt
 !PerlinNoiseConfig.cmake.in
@@ -174,7 +174,7 @@ qrc_*.cpp
 ui_*.h
 *.qmlc
 *.jsc
-Makefile*
+build/Makefile*
 *build-*
 
 # Xcode
